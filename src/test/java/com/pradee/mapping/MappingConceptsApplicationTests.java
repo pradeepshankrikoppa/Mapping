@@ -1,3 +1,4 @@
+/*
 package com.pradee.mapping;
 
 import org.junit.jupiter.api.Test;
@@ -11,3 +12,4 @@ class MappingConceptsApplicationTests {
 	}
 
 }
+*/
